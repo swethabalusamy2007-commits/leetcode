@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0495-teemo-attacking) |
 | [0575-distribute-candies](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0575-distribute-candies) |
 | [0605-can-place-flowers](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0605-can-place-flowers) |
+| [0628-maximum-product-of-three-numbers](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0717-1-bit-and-2-bit-characters](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0717-1-bit-and-2-bit-characters) |
 | [0724-find-pivot-index](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0766-toeplitz-matrix) |
@@ -31,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0050-powx-n](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0189-rotate-array) |
+| [0628-maximum-product-of-three-numbers](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 ## Two Pointers
 |  |
 | ------- |
@@ -67,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0455-assign-cookies) |
+| [0628-maximum-product-of-three-numbers](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 ## Quicksort
 |  |
 | ------- |
