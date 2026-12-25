@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0724-find-pivot-index) |
 | [0766-toeplitz-matrix](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0766-toeplitz-matrix) |
 | [0860-lemonade-change](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0860-lemonade-change) |
+| [1051-height-checker](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/1051-height-checker) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Math
 |  |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0389-find-the-difference](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0455-assign-cookies) |
 | [0628-maximum-product-of-three-numbers](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
+| [1051-height-checker](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/1051-height-checker) |
 ## Quicksort
 |  |
 | ------- |
@@ -111,4 +113,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Counting Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/1051-height-checker) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
