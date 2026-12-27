@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0058-length-of-last-word](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0058-length-of-last-word) |
+| [0171-excel-sheet-column-number](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0242-valid-anagram) |
 | [0389-find-the-difference](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0389-find-the-difference) |
 ## Array
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0050-powx-n) |
+| [0171-excel-sheet-column-number](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0189-rotate-array](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0189-rotate-array) |
 | [0628-maximum-product-of-three-numbers](https://github.com/swethabalusamy2007-commits/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 ## Two Pointers
